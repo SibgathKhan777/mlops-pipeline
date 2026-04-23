@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "rows_processed": 9996,
+  "metric": "signal_rate",
+  "value": 0.4987,
+  "latency_ms": 46,
+  "seed": 42,
+  "status": "success",
+  "ema_signal_rate": 0.4972,
+  "signal_crossovers": 2782,
+  "signal_quality": "noisy",
+  "above_mean_streak_max": 26,
+  "sma_vs_ema_agreement_rate": 0.9325
+}

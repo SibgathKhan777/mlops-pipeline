@@ -1,0 +1,6 @@
+2026-04-23T16:53:19 | INFO | Config loaded: seed=42, version=v1, window=5
+2026-04-23T16:53:19 | INFO | Data loaded: 10000 rows, columns=['date', 'open', 'high', 'low', 'close', 'volume']
+2026-04-23T16:53:19 | INFO | Window=5: starting computation
+2026-04-23T16:53:19 | INFO | Window=5: done | rows=9996, crossovers=2782, sma_signal_rate=0.4987
+2026-04-23T16:53:19 | INFO | Metrics written to metrics.json
+2026-04-23T16:53:19 | INFO | Finished in 46 ms
